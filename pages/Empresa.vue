@@ -85,7 +85,7 @@ useHead({
         name: "Imoberdorf Hnos. S.A.",
         url: "https://www.imoberdorfhnos.com.ar",
         logo: "https://www.imoberdorfhnos.com.ar/img/Empresa/empresa1.jpg",
-        foundingDate: "1968",
+        foundingDate: "1966",
         founders: [{ "@type": "Person", name: "Héctor Luis Imoberdorf" }],
         address: {
           "@type": "PostalAddress",
@@ -111,8 +111,8 @@ useHead({
 
 const data = [
   {
-    year: "1968",
-    info: "La empresa fue fundada en 1968 por Héctor Luis Imoberdorf, quien, tras completar sus estudios en la Escuela Nacional de Educación Técnica N°1 Guillermo Lehmann de Rafaela, comenzó a trabajar en un taller mecánico especializado en electricidad del automóvil. Esta experiencia le permitió adquirir los conocimientos necesarios para iniciar su propio emprendimiento.",
+    year: "1966",
+    info: "La empresa fue fundada en 1966 por Héctor Luis Imoberdorf, quien, tras completar sus estudios en la Escuela Nacional de Educación Técnica N°1 Guillermo Lehmann de Rafaela, comenzó a trabajar en un taller mecánico especializado en electricidad del automóvil. Esta experiencia le permitió adquirir los conocimientos necesarios para iniciar su propio emprendimiento.",
     banner: "Empresa1.jpg",
   },
 
